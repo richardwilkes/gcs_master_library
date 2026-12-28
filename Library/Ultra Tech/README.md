@@ -44,7 +44,7 @@ The list of deviations is:
 * Minigun, 7mmCL uses Chandley's 11 lb belt-fed reload weight and 34 lb loaded weight since the sum of the weight of the ammo otherwise exceeds the reload weight.
 * Needler, 3mmN uses 0.4 lb reload weight and 1.1 lb loaded weight since otherwise the weight of the ammo equals the entire loaded weight.
 * Paint Carbine uses 1.25lb reload weight when tracking individual shots, as that's how much 50 shots actually weighs.
-* Portable Railgun, 10mm uses 2.7 lb reload weight and 21.2 lb loaded weight since otherwise the weight of the ammo exceeds the entire loaded weight. This differs from Chandley's listed stats since they include cell weight that we track separately.
+* Portable Railgun, 10mm uses 2.4 lb reload weight since otherwise the weight of the ammo exceeds the weight of a full magazine.
 * Sniper Grav Gun uses 1.1 lb reload weight and 10.1 lb loaded weight since otherwise the weight of the ammo equals the entire loaded weight. This differs from Chandey's listed stats since they include cell weight that we track separately.
 * Storm Carbine, 10mmCL uses 2.2 lb reload weight and 8.2 lb loaded weight since the sum of the weight of the ammo otherwise equals the reload weight.
 * Tangler Pistol's unloaded weight subtracts 0.48lbs instead of 0.5lbs, the _exact_ weight of 4x 25mmT.
